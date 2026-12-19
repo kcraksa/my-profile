@@ -65,8 +65,9 @@ html:not(.js) .progress { display: none; }
 .portrait::before { content: ""; position: absolute; left: 50%; bottom: -18%; width: 90%; aspect-ratio: 1; transform: translateX(-50%); border-radius: 50%; background: var(--color-accent); }
 .portrait img { position: absolute; left: 50%; bottom: 0; height: 108%; width: auto; max-width: none; transform: translateX(-50%); }
 .hero-foot { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-lg); margin-top: var(--space-2xl); padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-line); }
-.stat b { display: block; font-size: var(--text-3xl); font-weight: 650; letter-spacing: -0.045em; line-height: 1; }
-.stat > span { display: block; margin-top: 0.5rem; font-size: var(--text-sm); color: var(--color-ink-3); max-width: 20rem; }
+.stat b { display: block; font-size: var(--text-xl); font-weight: 650; letter-spacing: -0.025em; line-height: 1.2; }
+.stat b span { background: linear-gradient(transparent 62%, var(--color-accent) 62%); }
+.stat > span { display: block; margin-top: 0.5rem; line-height: 1.5; font-size: var(--text-sm); color: var(--color-ink-3); max-width: 20rem; }
 
 /* ───────── generic section ───────── */
 .sec { padding-block: var(--space-3xl); }
@@ -199,8 +200,6 @@ html:not(.js) .progress { display: none; }
   .nav-in .nav-cta { display: none; }
   .hero { padding-top: var(--space-xl); }
   .hero-foot { grid-template-columns: minmax(0, 1fr); gap: var(--space-md); }
-  .stat { display: grid; grid-template-columns: 5rem minmax(0, 1fr); align-items: baseline; gap: var(--space-md); }
-  .stat > span { margin-top: 0; }
   .steps { grid-template-columns: minmax(0, 1fr); }
   .btn.wide-m { width: 100%; }
   .cta-row .btn { width: 100%; }
