@@ -2,1082 +2,448 @@
 <html lang="en" prefix="og: https://ogp.me/ns#">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("js")}</script>
 
-  <!-- ══ PRIMARY SEO ══════════════════════════════════════════════
-       TODO: Setelah deploy ke Vercel, ganti semua URL
-       "hanenda-services.vercel.app" dengan URL Vercel Anda yang asli.
-       Juga update canonical href dan og:url di bawah.
-  ════════════════════════════════════════════════════════════════ -->
-  <title>Krisna Cipta Raksa | Senior Full-Stack Developer Jakarta – Web, Mobile & Enterprise App</title>
-  <meta name="description" content="Krisna Cipta Raksa adalah Senior Full-Stack Developer berbasis di Jakarta dengan 10+ tahun pengalaman. Spesialis web application, mobile app, dan enterprise system untuk korporasi & startup. Dipercaya oleh Astra Group, PT Gunanusa Utama, dan klien global. Konsultasi gratis!" />
-  <meta name="keywords" content="krisna cipta raksa, senior full stack developer jakarta, software developer indonesia, web developer jakarta, mobile app developer, laravel developer, nextjs developer, reactjs developer, company profile website, web application, enterprise software, jasa pembuatan website, freelance developer jakarta, flutter developer" />
+  <!-- Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 -->
+  <title>Krisna Cipta Raksa — Lead Frontend Engineer (React.js &amp; Next.js), Indonesia</title>
+  <meta name="description" content="Krisna Cipta Raksa is a Lead Frontend Engineer from Indonesia with 10 years of experience building scalable web apps in React.js and Next.js, backed by PHP and Node.js. See his work, experience and how to hire him." />
   <meta name="author" content="Krisna Cipta Raksa" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
-  <meta name="googlebot" content="index, follow" />
-  <link rel="canonical" href="https://hanenda-services.vercel.app/" />
+  <meta name="theme-color" content="#0d1117" />
+  <meta name="color-scheme" content="dark" />
+  <link rel="canonical" href="https://kcraksa.github.io/my-profile/" />
+  <link rel="alternate" hreflang="en" href="https://kcraksa.github.io/my-profile/" />
+  <link rel="alternate" hreflang="x-default" href="https://kcraksa.github.io/my-profile/" />
 
-  <!-- ══ GEO / LOCAL SEO ══════════════════════════════════════ -->
-  <meta name="geo.region" content="ID-JK" />
-  <meta name="geo.placename" content="Jakarta, Indonesia" />
-  <meta name="geo.position" content="-6.2088;106.8456" />
-  <meta name="ICBM" content="-6.2088, 106.8456" />
-  <meta name="language" content="English, Indonesian" />
-
-  <!-- ══ OPEN GRAPH (Facebook / LinkedIn / WhatsApp) ═══════════ -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://hanenda-services.vercel.app/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://kcraksa.github.io/my-profile/" />
   <meta property="og:site_name" content="Krisna Cipta Raksa" />
-  <meta property="og:title" content="Krisna Cipta Raksa | Senior Full-Stack Developer Jakarta" />
-  <meta property="og:description" content="Senior Full-Stack Developer di Jakarta. 10+ tahun membangun web app, mobile app & enterprise system untuk korporasi besar & startup. Tersedia untuk proyek baru." />
-  <meta property="og:image" content="https://hanenda-services.vercel.app/foto.png" />
+  <meta property="og:title" content="Krisna Cipta Raksa — Lead Frontend Engineer" />
+  <meta property="og:description" content="10 years building scalable web applications. React.js, Next.js, PHP, Node.js. Architecture Review Board member and frontend team lead." />
+  <meta property="og:image" content="https://kcraksa.github.io/my-profile/assets/og.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Krisna Cipta Raksa – Senior Full-Stack Developer Jakarta" />
-  <meta property="og:locale" content="id_ID" />
-  <meta property="og:locale:alternate" content="en_US" />
-
-  <!-- ══ TWITTER CARD ═════════════════════════════════════════ -->
+  <meta property="og:image:alt" content="Krisna Cipta Raksa — Lead Frontend Engineer, React.js and Next.js" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="profile:first_name" content="Krisna" />
+  <meta property="profile:last_name" content="Raksa" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:site" content="@krisnacipta" />
-  <meta name="twitter:creator" content="@krisnacipta" />
-  <meta name="twitter:title" content="Krisna Cipta Raksa | Senior Full-Stack Developer Jakarta" />
-  <meta name="twitter:description" content="Senior Full-Stack Developer Jakarta. 10+ tahun, 150+ project. Laravel, Next.js, React, Flutter & lebih. Tersedia untuk proyek baru." />
-  <meta name="twitter:image" content="https://hanenda-services.vercel.app/foto.png" />
+  <meta name="twitter:title" content="Krisna Cipta Raksa — Lead Frontend Engineer" />
+  <meta name="twitter:description" content="10 years building scalable web applications with React.js and Next.js." />
+  <meta name="twitter:image" content="https://kcraksa.github.io/my-profile/assets/og.png" />
+  <!-- Google Search Console: paste your verification tag here after adding the property
+  <meta name="google-site-verification" content="XXXXXXXX" /> -->
 
-  <!-- ══ HREFLANG (dual market: Indonesia + International) ═════ -->
-  <link rel="alternate" hreflang="id" href="https://hanenda-services.vercel.app/" />
-  <link rel="alternate" hreflang="en" href="https://hanenda-services.vercel.app/" />
-  <link rel="alternate" hreflang="x-default" href="https://hanenda-services.vercel.app/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="preload" href="fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/opt/foto.webp" as="image" type="image/webp" />
+  <link rel="stylesheet" href="css/main.css" />
 
-  <!-- ══ FAVICON ═══════════════════════════════════════════════ -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23004ac6'/><text y='.9em' font-size='70' x='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>K</text></svg>" />
-  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23004ac6'/><text y='.9em' font-size='70' x='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>K</text></svg>" />
-
-  <!-- ══ STRUCTURED DATA / JSON-LD ═════════════════════════════ -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Person",
-        "@id": "https://hanenda-services.vercel.app/#person",
+        "@id": "https://kcraksa.github.io/my-profile/#person",
         "name": "Krisna Cipta Raksa",
-        "url": "https://hanenda-services.vercel.app/",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://hanenda-services.vercel.app/foto.png",
-          "width": 800,
-          "height": 800
-        },
-        "description": "Senior Full-Stack Developer di Jakarta dengan 10+ tahun pengalaman. Spesialis web application, mobile app, dan enterprise system.",
-        "email": "kciptaraksa@gmail.com",
-        "foundingDate": "2014",
-        "areaServed": ["ID", "Worldwide"],
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Jakarta",
-          "addressRegion": "DKI Jakarta",
-          "addressCountry": "ID"
-        },
-        "sameAs": [
-          "https://github.com/krisna-cipta-raksa",
-          "https://www.linkedin.com/in/krisna-cipta-raksa-7a8573121/"
-        ],
-        "knowsAbout": [
-          "Software Development", "Web Application", "Mobile Application",
-          "Laravel", "Next.js", "React.js", "Vue.js", "Nest.js", "Python",
-          "Enterprise System", "API Development", "Database Optimization"
-        ]
-      },
-      {
-        "@type": "LocalBusiness",
-        "@id": "https://hanenda-services.vercel.app/#localbusiness",
-        "name": "Krisna Cipta Raksa — Full-Stack Developer",
-        "image": "https://hanenda-services.vercel.app/foto.png",
-        "url": "https://hanenda-services.vercel.app/",
-        "telephone": "",
-        "email": "kciptaraksa@gmail.com",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Jakarta",
-          "addressRegion": "DKI Jakarta",
-          "addressCountry": "ID"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": -6.2088,
-          "longitude": 106.8456
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-            "opens": "09:00",
-            "closes": "18:00"
-          }
-        ],
-        "priceRange": "$$",
-        "currenciesAccepted": "IDR, USD"
+        "alternateName": ["Krisna Raksa", "kcraksa"],
+        "url": "https://kcraksa.github.io/my-profile/",
+        "image": "https://kcraksa.github.io/my-profile/foto.png",
+        "email": "mailto:kciptaraksa@gmail.com",
+        "jobTitle": "Lead Frontend Engineer",
+        "description": "Lead Frontend Engineer with 10 years of professional experience building scalable web applications with React.js and Next.js, with backend knowledge in PHP and Node.js.",
+        "worksFor": { "@type": "Organization", "name": "PT Serasi Autoraya" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universitas Mercu Buana" },
+        "nationality": { "@type": "Country", "name": "Indonesia" },
+        "homeLocation": { "@type": "Country", "name": "Indonesia" },
+        "knowsAbout": ["React.js", "Next.js", "Vue.js", "JavaScript", "jQuery", "PHP", "Node.js", "MySQL", "Microsoft SQL Server", "REST APIs", "Frontend architecture", "Code review", "Figma", "Requirement gathering", "System analysis and design"],
+        "sameAs": ["https://www.linkedin.com/in/krisna-cipta-raksa-7a8573121/", "https://github.com/kcraksa"],
+        "mainEntityOfPage": { "@id": "https://kcraksa.github.io/my-profile/#webpage" }
       },
       {
         "@type": "WebSite",
-        "@id": "https://hanenda-services.vercel.app/#website",
-        "url": "https://hanenda-services.vercel.app/",
-        "name": "Krisna Cipta Raksa",
-        "description": "Portfolio Krisna Cipta Raksa – Senior Full-Stack Developer Jakarta.",
-        "publisher": { "@id": "https://hanenda-services.vercel.app/#organization" },
-        "inLanguage": ["id", "en"],
-        "potentialAction": {
-          "@type": "ContactAction",
-          "target": "https://hanenda-services.vercel.app/#contact",
-          "name": "Konsultasi Gratis"
-        }
+        "@id": "https://kcraksa.github.io/my-profile/#website",
+        "url": "https://kcraksa.github.io/my-profile/",
+        "name": "Krisna Cipta Raksa — Portfolio",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://kcraksa.github.io/my-profile/#person" }
       },
       {
-        "@type": "WebPage",
-        "@id": "https://hanenda-services.vercel.app/#webpage",
-        "url": "https://hanenda-services.vercel.app/",
-        "name": "Krisna Cipta Raksa | Senior Full-Stack Developer Jakarta",
-        "isPartOf": { "@id": "https://hanenda-services.vercel.app/#website" },
-        "about": { "@id": "https://hanenda-services.vercel.app/#organization" },
-        "description": "Portfolio dan jasa software development dari Hanenda Services, Jakarta.",
-        "breadcrumb": {
-          "@type": "BreadcrumbList",
-          "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://hanenda-services.vercel.app/" }
-          ]
-        }
+        "@type": "ProfilePage",
+        "@id": "https://kcraksa.github.io/my-profile/#webpage",
+        "url": "https://kcraksa.github.io/my-profile/",
+        "name": "Krisna Cipta Raksa — Lead Frontend Engineer (React.js & Next.js)",
+        "isPartOf": { "@id": "https://kcraksa.github.io/my-profile/#website" },
+        "about": { "@id": "https://kcraksa.github.io/my-profile/#person" },
+        "mainEntity": { "@id": "https://kcraksa.github.io/my-profile/#person" },
+        "primaryImageOfPage": { "@type": "ImageObject", "url": "https://kcraksa.github.io/my-profile/assets/og.png", "width": 1200, "height": 630 },
+        "inLanguage": "en",
+        "dateModified": "2026-12-19"
       },
       {
-        "@type": "ProfessionalService",
-        "@id": "https://hanenda-services.vercel.app/#service",
-        "name": "Software Development Services",
-        "provider": { "@id": "https://hanenda-services.vercel.app/#organization" },
-        "serviceType": [
-          "Web Application Development",
-          "Mobile Application Development",
-          "Company Profile Website",
-          "Enterprise System",
-          "API Development",
-          "Warehouse Management System",
-          "E-Commerce Development"
-        ],
-        "areaServed": { "@type": "Country", "name": "Indonesia" },
-        "availableChannel": {
-          "@type": "ServiceChannel",
-          "serviceUrl": "https://hanenda-services.vercel.app/#contact",
-          "serviceLocation": {
-            "@type": "Place",
-            "address": { "addressLocality": "Jakarta", "addressCountry": "ID" }
-          }
-        }
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Berapa biaya jasa pembuatan website di Hanenda Services?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Biaya pembuatan website bervariasi tergantung kebutuhan proyek. Hubungi kami melalui form kontak untuk mendapatkan estimasi biaya yang akurat dan konsultasi gratis."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Teknologi apa yang digunakan Hanenda Services?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Kami menggunakan Laravel, Next.js, React.js, Vue.js, Nest.js, dan Python untuk membangun aplikasi web dan mobile yang scalable dan high-performance."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Apakah Hanenda Services bisa mengerjakan proyek remote atau luar Jakarta?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ya, kami melayani klien dari seluruh Indonesia dan mancanegara secara remote. Kami sudah berpengalaman mengelola proyek jarak jauh secara profesional."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Berapa lama pengerjaan sebuah web application?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Tergantung kompleksitas proyek. Company profile umumnya selesai dalam 2–4 minggu, sedangkan web application atau enterprise system bisa memakan waktu 1–6 bulan."
-            }
-          }
+        "@type": "ItemList",
+        "name": "Selected works by Krisna Cipta Raksa",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "item": { "@type": "WebApplication", "name": "TRACtoGo", "url": "https://tractogo.trac.astra.co.id/car-rental", "description": "Transportation web app with car rental, bus rental and airport transfer services." } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "WebSite", "name": "TRAC Company Profile", "url": "https://trac.astra.co.id", "description": "Corporate website for TRAC Rent Car, one of Indonesia's largest vehicle rental companies." } },
+          { "@type": "ListItem", "position": 3, "item": { "@type": "WebApplication", "name": "Gunanusa WMS", "description": "Custom warehouse management system covering real-time inventory, logistics and operational reporting." } },
+          { "@type": "ListItem", "position": 4, "item": { "@type": "WebSite", "name": "Studiokado", "url": "https://studiokado.co.id", "description": "Digital gifting platform with multi-step checkout and product personalization." } },
+          { "@type": "ListItem", "position": 5, "item": { "@type": "WebApplication", "name": "Zenenta Shop", "url": "https://shop.zenenta.com", "description": "Mobile-first e-commerce app with a dynamic product catalog and streamlined checkout." } },
+          { "@type": "ListItem", "position": 6, "item": { "@type": "WebSite", "name": "Indomaja", "url": "https://indomaja.com", "description": "Showcase platform for traditional handicraft products from Yogyakarta, built with Next.js." } },
+          { "@type": "ListItem", "position": 7, "item": { "@type": "WebSite", "name": "Pie Multilingual Service", "url": "https://piemultilingual.com", "description": "Website for a multilingual services company." } }
         ]
       }
     ]
   }
   </script>
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet" />
-
-  <script>
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            "surface-container":         "#ededf9",
-            "surface-tint":              "#0053db",
-            "on-primary":                "#ffffff",
-            "on-secondary":              "#ffffff",
-            "on-primary-fixed-variant":  "#003ea8",
-            "inverse-on-surface":        "#f0f0fb",
-            "surface-container-high":    "#e7e7f3",
-            "primary-container":         "#2563eb",
-            "tertiary-fixed":            "#ffdbcd",
-            "background":                "#faf8ff",
-            "outline-variant":           "#c3c6d7",
-            "primary":                   "#004ac6",
-            "surface-dim":               "#d9d9e5",
-            "on-secondary-container":    "#57657a",
-            "inverse-primary":           "#b4c5ff",
-            "on-surface-variant":        "#434655",
-            "on-primary-fixed":          "#00174b",
-            "tertiary":                  "#943700",
-            "surface-variant":           "#e1e2ed",
-            "error":                     "#ba1a1a",
-            "on-tertiary":               "#ffffff",
-            "on-error-container":        "#93000a",
-            "secondary-container":       "#d5e3fc",
-            "on-secondary-fixed":        "#0d1c2e",
-            "on-tertiary-fixed":         "#360f00",
-            "on-background":             "#191b23",
-            "surface-container-highest": "#e1e2ed",
-            "secondary-fixed":           "#d5e3fc",
-            "secondary-fixed-dim":       "#b9c7df",
-            "surface-container-low":     "#f3f3fe",
-            "on-tertiary-fixed-variant": "#7d2d00",
-            "surface-container-lowest":  "#ffffff",
-            "on-error":                  "#ffffff",
-            "primary-fixed":             "#dbe1ff",
-            "tertiary-fixed-dim":        "#ffb596",
-            "secondary":                 "#515f74",
-            "surface-bright":            "#faf8ff",
-            "on-secondary-fixed-variant":"#3a485b",
-            "tertiary-container":        "#bc4800",
-            "primary-fixed-dim":         "#b4c5ff",
-            "on-primary-container":      "#eeefff",
-            "surface":                   "#faf8ff",
-            "on-tertiary-container":     "#ffede6",
-            "inverse-surface":           "#2e3039",
-            "outline":                   "#737686",
-            "error-container":           "#ffdad6",
-            "on-surface":                "#191b23"
-          },
-          fontFamily: {
-            headline: ["Manrope", "sans-serif"],
-            body:     ["Inter", "sans-serif"],
-            label:    ["Inter", "sans-serif"],
-            mono:     ["JetBrains Mono", "monospace"]
-          },
-          borderRadius: {
-            DEFAULT: "0.25rem",
-            lg:   "0.5rem",
-            xl:   "0.75rem",
-            "2xl":"1rem",
-            "3xl":"1.5rem",
-            full: "9999px"
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    html { scroll-behavior: smooth; }
-    /* Base typography: explicit 16 px base size and 1.5 line-height for readability */
-    body { font-family: 'Inter', sans-serif; background-color: #faf8ff; color: #191b23; font-size: 1rem; line-height: 1.5; }
-    h1, h2, h3, h4 { font-family: 'Manrope', sans-serif; }
-    .tech-chip { font-family: 'JetBrains Mono', monospace; }
-    .glass-nav { backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
-
-    /* Scroll-reveal animation */
-    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
-    .reveal.visible { opacity: 1; transform: translateY(0); }
-
-    /* Active nav link */
-    .nav-link.active { color: #004ac6; font-weight: 700; border-bottom: 2px solid #004ac6; }
-
-    /* Mobile menu */
-    #mobile-menu { transition: max-height 0.3s ease, opacity 0.3s ease; max-height: 0; opacity: 0; overflow: hidden; }
-    #mobile-menu.open { max-height: 400px; opacity: 1; }
-
-    /* Gradient hero text */
-    .gradient-text { background: linear-gradient(135deg, #004ac6, #2563eb); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-
-    /* Subtle card hover glow */
-    .project-card:hover { box-shadow: 0 20px 60px rgba(0, 74, 198, 0.08); }
-
-    /* WCAG 2.2 – focus-visible outline for keyboard navigation (SC 2.4.7 / 2.4.11) */
-    a:focus-visible, button:focus-visible { outline: 2px solid #004ac6; outline-offset: 3px; border-radius: 4px; }
-  </style>
+  <noscript><style>.cursor,.progress,.noise{display:none}</style></noscript>
 </head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
 
-<body class="antialiased selection:bg-primary-fixed selection:text-on-primary-fixed">
-
-  <!-- ══════════════════════  NAVIGATION  ══════════════════════ -->
-  <header id="navbar" class="sticky top-0 w-full z-50 bg-white/80 glass-nav transition-all duration-300 border-b border-outline-variant/20">
-    <nav class="flex justify-between items-center w-full px-6 lg:px-8 py-4 max-w-7xl mx-auto">
-
-      <!-- Logo -->
-      <a href="#home" class="text-xl font-extrabold tracking-tight text-primary select-none" aria-label="Krisna Cipta Raksa – Home">
-        krisna<span class="text-on-surface">.dev</span>
-      </a>
-
-      <!-- Desktop links -->
-      <div class="hidden md:flex items-center space-x-8">
-        <a href="#home"      class="nav-link text-on-surface-variant font-medium hover:text-primary transition-all duration-200 pb-0.5">Home</a>
-        <a href="#tech"      class="nav-link text-on-surface-variant font-medium hover:text-primary transition-all duration-200 pb-0.5">Tech Stack</a>
-        <a href="#experience" class="nav-link text-on-surface-variant font-medium hover:text-primary transition-all duration-200 pb-0.5">Experience</a>
-        <a href="#portfolio" class="nav-link text-on-surface-variant font-medium hover:text-primary transition-all duration-200 pb-0.5">Portfolio</a>
-        <a href="#about"     class="nav-link text-on-surface-variant font-medium hover:text-primary transition-all duration-200 pb-0.5">About</a>
+  <header class="nav" id="nav">
+    <nav class="nav-in" aria-label="Primary">
+      <a class="brand" href="#home" aria-label="Krisna Cipta Raksa — home"><i></i>kcraksa</a>
+      <div class="nav-links" id="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#stack">Stack</a>
+        <a href="#work">Work</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
       </div>
-
-      <!-- CTA + Hamburger -->
-      <div class="flex items-center gap-4">
-        <a href="#contact" class="hidden sm:inline-flex items-center px-6 py-2.5 bg-primary text-on-primary rounded-xl font-semibold text-sm hover:opacity-90 active:scale-95 transition-all duration-200">
-          Let's Connect
-        </a>
-        <button id="hamburger" aria-label="Toggle menu" class="md:hidden flex flex-col justify-center items-center gap-1.5 w-8 h-8">
-          <span class="hamburger-bar block w-6 h-0.5 bg-on-surface rounded-full transition-all duration-300"></span>
-          <span class="hamburger-bar block w-6 h-0.5 bg-on-surface rounded-full transition-all duration-300"></span>
-          <span class="hamburger-bar block w-4 h-0.5 bg-on-surface rounded-full transition-all duration-300"></span>
-        </button>
-      </div>
+      <a class="btn btn-primary btn-sm nav-cta magnetic" href="#contact">Hire me</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span></button>
     </nav>
-
-    <!-- Mobile menu -->
-    <div id="mobile-menu" class="md:hidden bg-white/95 glass-nav px-6 pb-4">
-      <div class="flex flex-col gap-1 pt-2">
-        <a href="#home"      class="nav-link-mobile px-4 py-3 rounded-xl text-on-surface-variant font-medium hover:bg-primary-fixed hover:text-primary transition-all">Home</a>
-        <a href="#tech"      class="nav-link-mobile px-4 py-3 rounded-xl text-on-surface-variant font-medium hover:bg-primary-fixed hover:text-primary transition-all">Tech Stack</a>
-        <a href="#experience" class="nav-link-mobile px-4 py-3 rounded-xl text-on-surface-variant font-medium hover:bg-primary-fixed hover:text-primary transition-all">Experience</a>
-        <a href="#portfolio" class="nav-link-mobile px-4 py-3 rounded-xl text-on-surface-variant font-medium hover:bg-primary-fixed hover:text-primary transition-all">Portfolio</a>
-        <a href="#about"     class="nav-link-mobile px-4 py-3 rounded-xl text-on-surface-variant font-medium hover:bg-primary-fixed hover:text-primary transition-all">About</a>
-        <a href="#contact"   class="mt-2 px-4 py-3 bg-primary text-on-primary rounded-xl font-semibold text-center hover:opacity-90 transition-all">Let's Connect</a>
-      </div>
-    </div>
   </header>
 
-  <main>
-
-    <!-- ══════════════════════  HERO  ══════════════════════ -->
-    <section id="home" class="relative pt-24 pb-32 px-6 lg:px-8 overflow-hidden">
-      <!-- Background decoration -->
-      <div class="absolute inset-0 pointer-events-none overflow-hidden">
-        <div class="absolute top-0 right-0 w-[40rem] h-[40rem] bg-primary/5 rounded-full blur-3xl translate-x-1/3 -translate-y-1/4"></div>
-        <div class="absolute bottom-0 left-0 w-[30rem] h-[30rem] bg-primary-fixed/60 rounded-full blur-3xl -translate-x-1/3 translate-y-1/3"></div>
+  <main id="main">
+    <!-- ═════════ HERO ═════════ -->
+    <section class="hero" id="home" aria-labelledby="h1">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-glow"></div>
+        <div class="hero-ghost" data-speed="-0.12">FRONTEND</div>
+        <div class="floor"><div class="floor-grid"></div></div>
       </div>
-
-      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
-
-        <!-- Left column -->
-        <div class="lg:col-span-7 reveal">
-          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant text-sm font-semibold mb-8 shadow-sm">
-            <span class="material-symbols-outlined" style="font-size:18px; font-variation-settings:'FILL' 1;">verified</span>
-            Available for high-performance projects &bull; Jakarta, Indonesia
-          </div>
-
-          <h1 class="text-5xl lg:text-6xl xl:text-7xl font-extrabold tracking-tight text-on-surface leading-[1.1] mb-8">
-            Building Scalable <span class="gradient-text">Enterprise Solutions</span> for Global Impact.
+      <div class="wrap hero-in">
+        <div class="hero-copy">
+          <p class="kicker"><i></i><span>&lt;<b>LeadFrontendEngineer</b> /&gt;</span></p>
+          <h1 class="h1" id="h1" data-split>
+            <span class="name">
+              <span class="line"><span>Krisna</span></span>
+              <span class="line"><span class="outline">Cipta</span></span>
+              <span class="line"><span>Raksa</span></span>
+            </span>
+            <span class="role">Lead Frontend Engineer, <em>React.js</em> &amp; <em>Next.js</em></span>
           </h1>
-
-          <p class="text-xl text-on-surface-variant max-w-2xl mb-10 leading-relaxed">
-            I'm <strong class="text-on-surface font-semibold">Krisna Cipta Raksa</strong>, a Senior Full-Stack Developer with 10+ years of experience. I specialize in building robust web apps, mobile applications, and enterprise systems that deliver real business value.
-          </p>
-
-          <div class="flex flex-wrap gap-4">
-            <a href="#portfolio" class="inline-flex items-center gap-2 px-8 py-4 bg-primary text-on-primary rounded-xl font-bold text-lg hover:opacity-90 active:scale-95 transition-all duration-200">
-              Explore Portfolio
-              <span class="material-symbols-outlined" style="font-size:20px;">arrow_forward</span>
-            </a>
-            <a href="#contact" class="inline-flex items-center px-8 py-4 bg-secondary-container text-on-secondary-fixed-variant rounded-xl font-bold text-lg hover:bg-primary-fixed transition-all duration-200">
-              Get in Touch
-            </a>
+          <p class="hero-lead rv">I turn complex business requirements into fast, scalable web applications — and lead the team and the architecture that keeps them that way.</p>
+          <div class="hero-cta rv">
+            <a class="btn btn-primary magnetic" href="#contact">Let’s work together <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost magnetic" href="#work">See selected work</a>
           </div>
         </div>
 
-        <!-- Right column -->
-        <div class="lg:col-span-5 relative reveal" style="transition-delay: 0.15s">
-          <div class="relative rounded-3xl overflow-hidden bg-surface-container-high" style="aspect-ratio:4/5;">
-            <div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-transparent"></div>
-            <img
-              src="foto.png"
-              alt="Krisna Cipta Raksa — Senior Full-Stack Developer Jakarta"
-              class="w-full h-full object-cover rounded-2xl"
-              style="object-position: center 10%;"
-              loading="eager"
-            />
-          </div>
-
-
+        <div class="portrait rv" id="portrait">
+          <div class="portrait-disc" aria-hidden="true"></div>
+          <img src="assets/opt/foto.webp" width="408" height="612" alt="Portrait of Krisna Cipta Raksa, Lead Frontend Engineer" fetchpriority="high" />
+          <span class="chip c1" data-depth="0.9" aria-hidden="true">React.js</span>
+          <span class="chip c2" data-depth="0.5" aria-hidden="true">Next.js</span>
+          <span class="chip c3" data-depth="1.2" aria-hidden="true">Node.js</span>
+          <span class="chip c4" data-depth="0.7" aria-hidden="true">Vue.js</span>
         </div>
 
-      </div>
-    </section>
-
-    <!-- ══════════════════════  TECH STACK  ══════════════════════ -->
-    <section id="tech" class="py-24 bg-surface-container-low">
-      <div class="max-w-7xl mx-auto px-6 lg:px-8">
-
-        <div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-16 reveal">
-          <div class="max-w-2xl">
-            <h2 class="text-3xl font-extrabold tracking-tight mb-4 text-on-surface">The Digital Toolkit</h2>
-            <p class="text-on-surface-variant text-lg">I pick the right tool for each job, not just whatever's trending. Every stack choice is driven by performance, long-term maintainability, and your product's growth.</p>
-          </div>
-          <div class="h-px flex-1 bg-outline-variant/30 hidden md:block mb-3 ml-8"></div>
-        </div>
-
-        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-5">
-
-          <!-- Laravel -->
-          <div class="reveal tech-card bg-surface-container-lowest p-6 rounded-2xl flex flex-col items-center text-center gap-3 transition-all duration-300 hover:scale-105 border border-transparent hover:border-primary/10 cursor-default" style="box-shadow: 0 2px 12px rgba(0,0,0,0.03);">
-            <div class="w-14 h-14 rounded-xl bg-red-50 flex items-center justify-center p-2.5">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel" class="w-full h-full object-contain" loading="lazy" />
-            </div>
-            <span class="tech-chip text-sm font-bold text-on-surface">Laravel</span>
-          </div>
-
-          <!-- Next.js -->
-          <div class="reveal tech-card bg-surface-container-lowest p-6 rounded-2xl flex flex-col items-center text-center gap-3 transition-all duration-300 hover:scale-105 border border-transparent hover:border-primary/10 cursor-default" style="box-shadow: 0 2px 12px rgba(0,0,0,0.03); transition-delay:0.05s">
-            <div class="w-14 h-14 rounded-xl bg-slate-50 flex items-center justify-center p-2.5">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" alt="Next.js" class="w-full h-full object-contain" loading="lazy" />
-            </div>
-            <span class="tech-chip text-sm font-bold text-on-surface">Next.js</span>
-          </div>
-
-          <!-- NestJS -->
-          <div class="reveal tech-card bg-surface-container-lowest p-6 rounded-2xl flex flex-col items-center text-center gap-3 transition-all duration-300 hover:scale-105 border border-transparent hover:border-primary/10 cursor-default" style="box-shadow: 0 2px 12px rgba(0,0,0,0.03); transition-delay:0.10s">
-            <div class="w-14 h-14 rounded-xl bg-red-50 flex items-center justify-center p-2.5">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" alt="NestJS" class="w-full h-full object-contain" loading="lazy" />
-            </div>
-            <span class="tech-chip text-sm font-bold text-on-surface">NestJS</span>
-          </div>
-
-          <!-- Vue.js -->
-          <div class="reveal tech-card bg-surface-container-lowest p-6 rounded-2xl flex flex-col items-center text-center gap-3 transition-all duration-300 hover:scale-105 border border-transparent hover:border-primary/10 cursor-default" style="box-shadow: 0 2px 12px rgba(0,0,0,0.03); transition-delay:0.15s">
-            <div class="w-14 h-14 rounded-xl bg-green-50 flex items-center justify-center p-2.5">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" alt="Vue.js" class="w-full h-full object-contain" loading="lazy" />
-            </div>
-            <span class="tech-chip text-sm font-bold text-on-surface">Vue.js</span>
-          </div>
-
-          <!-- React.js -->
-          <div class="reveal tech-card bg-surface-container-lowest p-6 rounded-2xl flex flex-col items-center text-center gap-3 transition-all duration-300 hover:scale-105 border border-transparent hover:border-primary/10 cursor-default" style="box-shadow: 0 2px 12px rgba(0,0,0,0.03); transition-delay:0.20s">
-            <div class="w-14 h-14 rounded-xl bg-sky-50 flex items-center justify-center p-2.5">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React.js" class="w-full h-full object-contain" loading="lazy" />
-            </div>
-            <span class="tech-chip text-sm font-bold text-on-surface">React.js</span>
-          </div>
-
-          <!-- Flutter -->
-          <div class="reveal tech-card bg-surface-container-lowest p-6 rounded-2xl flex flex-col items-center text-center gap-3 transition-all duration-300 hover:scale-105 border border-transparent hover:border-primary/10 cursor-default" style="box-shadow: 0 2px 12px rgba(0,0,0,0.03); transition-delay:0.05s">
-            <div class="w-14 h-14 rounded-xl bg-sky-50 flex items-center justify-center p-2.5">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" alt="Flutter" class="w-full h-full object-contain" loading="lazy" />
-            </div>
-            <span class="tech-chip text-sm font-bold text-on-surface">Flutter</span>
-          </div>
-
-          <!-- TypeScript -->
-          <div class="reveal tech-card bg-surface-container-lowest p-6 rounded-2xl flex flex-col items-center text-center gap-3 transition-all duration-300 hover:scale-105 border border-transparent hover:border-primary/10 cursor-default" style="box-shadow: 0 2px 12px rgba(0,0,0,0.03); transition-delay:0.10s">
-            <div class="w-14 h-14 rounded-xl bg-blue-50 flex items-center justify-center p-2.5">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" class="w-full h-full object-contain" loading="lazy" />
-            </div>
-            <span class="tech-chip text-sm font-bold text-on-surface">TypeScript</span>
-          </div>
-
-          <!-- Python -->
-          <div class="reveal tech-card bg-surface-container-lowest p-6 rounded-2xl flex flex-col items-center text-center gap-3 transition-all duration-300 hover:scale-105 border border-transparent hover:border-primary/10 cursor-default" style="box-shadow: 0 2px 12px rgba(0,0,0,0.03); transition-delay:0.15s">
-            <div class="w-14 h-14 rounded-xl bg-blue-50 flex items-center justify-center p-2.5">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" class="w-full h-full object-contain" loading="lazy" />
-            </div>
-            <span class="tech-chip text-sm font-bold text-on-surface">Python</span>
-          </div>
-
-          <!-- MySQL -->
-          <div class="reveal tech-card bg-surface-container-lowest p-6 rounded-2xl flex flex-col items-center text-center gap-3 transition-all duration-300 hover:scale-105 border border-transparent hover:border-primary/10 cursor-default" style="box-shadow: 0 2px 12px rgba(0,0,0,0.03); transition-delay:0.20s">
-            <div class="w-14 h-14 rounded-xl bg-orange-50 flex items-center justify-center p-2.5">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" class="w-full h-full object-contain" loading="lazy" />
-            </div>
-            <span class="tech-chip text-sm font-bold text-on-surface">MySQL</span>
-          </div>
-
-          <!-- Docker -->
-          <div class="reveal tech-card bg-surface-container-lowest p-6 rounded-2xl flex flex-col items-center text-center gap-3 transition-all duration-300 hover:scale-105 border border-transparent hover:border-primary/10 cursor-default" style="box-shadow: 0 2px 12px rgba(0,0,0,0.03); transition-delay:0.25s">
-            <div class="w-14 h-14 rounded-xl bg-sky-50 flex items-center justify-center p-2.5">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" class="w-full h-full object-contain" loading="lazy" />
-            </div>
-            <span class="tech-chip text-sm font-bold text-on-surface">Docker</span>
-          </div>
-
+        <div class="hero-foot rv">
+          <div class="stat"><b><span data-count="10">10</span><sup>yrs</sup></b><span>Building production web applications since 2016</span></div>
+          <div class="stat"><b><span data-count="3">3</span><sup>cos.</sup></b><span>Enterprise employers: Serasi Autoraya, Ciputra Group, Novell Pharmaceutical</span></div>
+          <div class="stat"><b>ARB</b><span>Weekly Architecture Review Board member</span></div>
         </div>
       </div>
     </section>
 
-    <!-- ══════════════════════  PORTFOLIO  ══════════════════════ -->
-    <section id="portfolio" class="py-24">
-      <div class="max-w-7xl mx-auto px-6 lg:px-8">
-
-        <div class="mb-16 reveal">
-          <h2 class="text-4xl font-extrabold tracking-tight mb-4 text-on-surface">Selected Works</h2>
-          <p class="text-on-surface-variant text-lg">Real-world projects for Indonesian corporations and startups, ranging from enterprise systems to high-traffic e-commerce platforms.</p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-
-          <!-- Project Card: TRAC Company Profile -->
-          <div class="project-card group relative bg-surface-container-lowest rounded-3xl overflow-hidden transition-all duration-300 hover:-translate-y-2 border border-outline-variant/10 reveal">
-            <div class="aspect-video bg-surface-container overflow-hidden">
-              <img
-                src="assets/trac_compro.png"
-                alt="TRAC Company Profile website"
-                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                loading="lazy"
-              />
-            </div>
-            <div class="p-8">
-              <div class="flex justify-between items-start mb-4">
-                <span class="px-3 py-1 rounded-full bg-secondary-container text-xs font-bold uppercase tracking-wider text-on-secondary-fixed-variant">Website</span>
-                <a href="https://trac.astra.co.id" target="_blank" rel="noopener noreferrer" class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" style="font-size:20px;">open_in_new</a>
-              </div>
-              <h3 class="text-xl font-bold mb-2 text-on-surface">TRAC Company Profile</h3>
-              <p class="text-on-surface-variant text-sm leading-relaxed">Corporate website for <strong class="font-semibold">TRAC Rent Car</strong>, one of Indonesia's largest vehicle rental companies.</p>
-            </div>
-          </div>
-
-          <!-- Project Card: TRACtoGo -->
-          <div class="project-card group relative bg-surface-container-lowest rounded-3xl overflow-hidden transition-all duration-300 hover:-translate-y-2 border border-outline-variant/10 reveal" style="transition-delay:0.05s">
-            <div class="aspect-video bg-surface-container overflow-hidden">
-              <img
-                src="assets/tractogo.png"
-                alt="TRACtoGo vehicle rental application"
-                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                loading="lazy"
-              />
-            </div>
-            <div class="p-8">
-              <div class="flex justify-between items-start mb-4">
-                <span class="px-3 py-1 rounded-full bg-secondary-container text-xs font-bold uppercase tracking-wider text-on-secondary-fixed-variant">Web Application</span>
-                <a href="https://tractogo.trac.astra.co.id/car-rental" target="_blank" rel="noopener noreferrer" class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" style="font-size:20px;">open_in_new</a>
-              </div>
-              <h3 class="text-xl font-bold mb-2 text-on-surface">TRACtoGo</h3>
-              <p class="text-on-surface-variant text-sm leading-relaxed">Transportation solution web app with multi services such as Rent Car, Rent Bus and Airport Transfer.</p>
-            </div>
-          </div>
-
-          <!-- Project Card: Gunanusa WMS -->
-          <div class="project-card group relative bg-surface-container-lowest rounded-3xl overflow-hidden transition-all duration-300 hover:-translate-y-2 border border-outline-variant/10 reveal" style="transition-delay:0.10s">
-            <div class="aspect-video bg-surface-container overflow-hidden">
-              <img
-                src="assets/wms-gunanusa.png"
-                alt="Gunanusa Traceability System (WMS)"
-                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                loading="lazy"
-              />
-            </div>
-            <div class="p-8">
-              <div class="flex justify-between items-start mb-4">
-                <span class="px-3 py-1 rounded-full bg-secondary-container text-xs font-bold uppercase tracking-wider text-on-secondary-fixed-variant">Internal System</span>
-                <!-- <span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" style="font-size:20px;">open_in_new</span> -->
-              </div>
-              <h3 class="text-xl font-bold mb-2 text-on-surface">Gunanusa WMS</h3>
-              <p class="text-on-surface-variant text-sm leading-relaxed">Custom Warehouse Management System for <strong class="font-semibold">PT Gunanusa Utama</strong>, covering real-time inventory, logistics, and operational reporting.</p>
-            </div>
-          </div>
-
-          <!-- Project Card: Tokopolis -->
-          <div class="project-card group relative bg-surface-container-lowest rounded-3xl overflow-hidden transition-all duration-300 hover:-translate-y-2 border border-outline-variant/10 reveal">
-            <div class="aspect-video bg-surface-container overflow-hidden">
-              <img
-                src="assets/piemultilingual.png"
-                alt="Pie Multilingual Service website"
-                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                loading="lazy"
-              />
-            </div>
-            <div class="p-8">
-              <div class="flex justify-between items-start mb-4">
-                <span class="px-3 py-1 rounded-full bg-secondary-container text-xs font-bold uppercase tracking-wider text-on-secondary-fixed-variant">Website</span>
-                <a href="https://piemultilingual.com" target="_blank" rel="noopener noreferrer" class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" style="font-size:20px;">open_in_new</a>
-              </div>
-              <h3 class="text-xl font-bold mb-2 text-on-surface">Pie Multilingual Service</h3>
-              <p class="text-on-surface-variant text-sm leading-relaxed">Website for PIE Multilingual Service, a services company from USA.</p>
-            </div>
-          </div>
-
-          <!-- Project Card: Studiokado -->
-          <div class="project-card group relative bg-surface-container-lowest rounded-3xl overflow-hidden transition-all duration-300 hover:-translate-y-2 border border-outline-variant/10 reveal" style="transition-delay:0.05s">
-            <div class="aspect-video bg-surface-container overflow-hidden">
-              <img
-                src="assets/studiokado.png"
-                alt="Studiokado website"
-                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                loading="lazy"
-              />
-            </div>
-            <div class="p-8">
-              <div class="flex justify-between items-start mb-4">
-                <span class="px-3 py-1 rounded-full bg-secondary-container text-xs font-bold uppercase tracking-wider text-on-secondary-fixed-variant">Website</span>
-                <a href="https://studiokado.co.id" target="_blank" rel="noopener noreferrer" class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" style="font-size:20px;">open_in_new</a>
-              </div>
-              <h3 class="text-xl font-bold mb-2 text-on-surface">Studiokado</h3>
-              <p class="text-on-surface-variant text-sm leading-relaxed">Digital gifting platform with multi-step checkout, product personalization, and real-time delivery integration for a smooth shopping experience.</p>
-            </div>
-          </div>
-
-          <!-- Project Card: Zenenta Shop -->
-          <div class="project-card group relative bg-surface-container-lowest rounded-3xl overflow-hidden transition-all duration-300 hover:-translate-y-2 border border-outline-variant/10 reveal" style="transition-delay:0.10s">
-            <div class="aspect-video bg-surface-container overflow-hidden">
-              <img
-                src="assets/zenenta.png"
-                alt="Zenenta Shop mobile-first e-commerce"
-                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                loading="lazy"
-              />
-            </div>
-            <div class="p-8">
-              <div class="flex justify-between items-start mb-4">
-                <span class="px-3 py-1 rounded-full bg-secondary-container text-xs font-bold uppercase tracking-wider text-on-secondary-fixed-variant">Application</span>
-                <a href="https://shop.zenenta.com" target="_blank" rel="noopener noreferrer" class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" style="font-size:20px;">open_in_new</a>
-              </div>
-              <h3 class="text-xl font-bold mb-2 text-on-surface">Zenenta Shop</h3>
-              <p class="text-on-surface-variant text-sm leading-relaxed">Mobile-first e-commerce app with a dynamic product catalog and a streamlined checkout flow optimized for conversion.</p>
-            </div>
-          </div>
-
-          <!-- Project Card: Indomaja -->
-          <div class="project-card group relative bg-surface-container-lowest rounded-3xl overflow-hidden transition-all duration-300 hover:-translate-y-2 border border-outline-variant/10 reveal" style="transition-delay:0.15s">
-            <div class="aspect-video bg-surface-container overflow-hidden">
-              <img
-                src="assets/indomaja.png"
-                alt="Indomaja – Indonesian handicraft products from Yogyakarta"
-                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-                loading="lazy"
-              />
-            </div>
-            <div class="p-8">
-              <div class="flex justify-between items-start mb-4">
-                <span class="px-3 py-1 rounded-full bg-secondary-container text-xs font-bold uppercase tracking-wider text-on-secondary-fixed-variant">Website</span>
-                <a href="https://indomaja.com" target="_blank" rel="noopener noreferrer" class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" style="font-size:20px;">open_in_new</a>
-              </div>
-              <h3 class="text-xl font-bold mb-2 text-on-surface">Indomaja</h3>
-              <p class="text-on-surface-variant text-sm leading-relaxed">UMKM showcase platform for traditional handicraft products from Yogyakarta including old limestone, old terracotta, GRC and other artisanal crafts. Built with Next.js for optimal performance and SEO.</p>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="mt-12 text-center reveal">
-          <a href="https://github.com/kcraksa" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-8 py-4 bg-surface-container-high rounded-xl font-bold text-on-surface hover:bg-surface-container-highest active:scale-95 transition-all duration-200">
-            View More on GitHub
-            <span class="material-symbols-outlined" style="font-size:20px;">open_in_new</span>
-          </a>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ══════════════════════  TIMELINE / EXPERIENCE  ══════════════════════ -->
-    <section id="experience" class="py-24 bg-white">
-      <div class="max-w-7xl mx-auto px-6 lg:px-8">
-        
-        <div class="mb-16 reveal">
-          <h2 class="text-4xl font-extrabold tracking-tight mb-4 text-on-surface">Professional Journey</h2>
-          <p class="text-on-surface-variant text-lg">Building enterprise-grade solutions since 2017.</p>
-        </div>
-
-        <div class="relative border-l-2 border-outline ml-4 md:ml-8 space-y-12">
-          
-          <!-- PT. Serasi Autoraya (Current) -->
-          <div class="relative pl-8 reveal">
-            <span class="absolute -left-[11px] top-0 w-5 h-5 bg-primary rounded-full border-4 border-white shadow-sm"></span>
-            <div class="flex flex-col md:flex-row md:items-center gap-4 mb-2">
-              <h3 class="text-2xl font-bold text-on-surface">PT. Serasi Autoraya</h3>
-              <span class="px-3 py-1 bg-primary-fixed text-on-primary-fixed-variant text-xs font-bold rounded-full uppercase tracking-wider w-fit">Full-time</span>
-            </div>
-            <div class="flex flex-col gap-1 text-on-surface-variant mb-4">
-              <p class="font-bold text-primary flex items-center gap-2">
-                <span class="material-symbols-outlined text-sm">terminal</span>
-                Frontend Developer
-              </p>
-              <p class="text-sm">Mar 2023 - Present &bull; Jakarta, Indonesia</p>
-              <p class="mt-2 text-on-surface-variant leading-relaxed text-sm">
-                Leading the frontend team for <strong class="text-on-surface font-semibold">TRACtoGo</strong> to develop user interfaces for both the main TRACtoGo website and various supporting systems within the TRAC ecosystem.
-              </p>
-            </div>
-            <div class="pt-2 border-t border-outline-variant/10">
-              <p class="font-bold text-on-surface-variant flex items-center gap-2">
-                <span class="material-symbols-outlined text-sm">settings_suggest</span>
-                Enterprise Apps Developer
-              </p>
-              <p class="text-xs text-on-surface-variant/80">May 2022 - Mar 2023</p>
-            </div>
-          </div>
-
-          <!-- Ciputra Group -->
-          <div class="relative pl-8 reveal" style="transition-delay:0.1s">
-            <span class="absolute -left-[11px] top-0 w-5 h-5 bg-secondary rounded-full border-4 border-white shadow-sm"></span>
-            <div class="flex flex-col md:flex-row md:items-center gap-4 mb-2">
-              <h3 class="text-2xl font-bold text-on-surface">Ciputra Group</h3>
-            </div>
-            <div class="flex flex-col gap-1 text-on-surface-variant mb-4">
-              <p class="font-bold text-primary flex items-center gap-2">
-                <span class="material-symbols-outlined text-sm">language</span>
-                Web Developer
-              </p>
-              <p class="text-sm">Jun 2020 - May 2022 &bull; Jakarta Raya, Indonesia</p>
-              <p class="mt-2 text-on-surface-variant leading-relaxed text-sm">
-                Developing Enterprise Resource Planning (ERP) applications with a focus on the Finance and Accounting module.
-              </p>
-            </div>
-          </div>
-
-          <!-- Novell Pharmaceutical -->
-          <div class="relative pl-8 reveal" style="transition-delay:0.2s">
-            <span class="absolute -left-[11px] top-0 w-5 h-5 bg-secondary rounded-full border-4 border-white shadow-sm"></span>
-            <div class="flex flex-col md:flex-row md:items-center gap-4 mb-2">
-              <h3 class="text-2xl font-bold text-on-surface">Novell Pharmaceutical Laboratories</h3>
-            </div>
-            <div class="flex flex-col gap-1 text-on-surface-variant">
-              <p class="font-bold text-primary flex items-center gap-2">
-                <span class="material-symbols-outlined text-sm">code</span>
-                Programmer
-              </p>
-              <p class="text-sm">Mar 2017 - Jun 2020 &bull; Jakarta, Indonesia</p>
-              <p class="mt-4 text-on-surface-variant leading-relaxed text-base max-w-3xl">
-                Helping companies in making information system applications, which are used by each division in the company to create an effective and efficient work process.
-              </p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ══════════════════════  ABOUT  ══════════════════════ -->
-    <section id="about" class="py-24 bg-surface-container-low overflow-hidden">
-      <div class="max-w-7xl mx-auto px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
-
-          <!-- Stats card -->
-          <div class="relative reveal">
-            <div class="w-full bg-white rounded-[2rem] p-10 lg:p-12 border border-outline-variant/20 flex flex-col justify-center" style="box-shadow: 0 4px 40px rgba(0,74,198,0.06);">
-              <div class="space-y-8">
-
-                <div class="flex items-center gap-6">
-                  <div class="w-20 h-20 rounded-2xl bg-primary-fixed flex items-center justify-center text-primary shrink-0">
-                    <span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">history</span>
-                  </div>
-                  <div>
-                    <div class="text-4xl font-extrabold text-primary">10+</div>
-                    <div class="text-on-surface-variant font-medium">Years Experience</div>
-                  </div>
-                </div>
-
-                <div class="flex items-center gap-6">
-                  <div class="w-20 h-20 rounded-2xl bg-secondary-container flex items-center justify-center text-on-secondary-container shrink-0">
-                    <span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">code_blocks</span>
-                  </div>
-                  <div>
-                    <div class="text-4xl font-extrabold text-on-surface">150+</div>
-                    <div class="text-on-surface-variant font-medium">Projects Delivered</div>
-                  </div>
-                </div>
-
-                <div class="flex items-center gap-6">
-                  <div class="w-20 h-20 rounded-2xl bg-tertiary-fixed flex items-center justify-center text-tertiary shrink-0">
-                    <span class="material-symbols-outlined text-4xl" style="font-variation-settings:'FILL' 1;">handshake</span>
-                  </div>
-                  <div>
-                    <div class="text-4xl font-extrabold text-tertiary">98%</div>
-                    <div class="text-on-surface-variant font-medium">Client Satisfaction</div>
-                  </div>
-                </div>
-
-              </div>
-            </div>
-
-            <!-- Decorative circles -->
-            <div class="absolute -top-8 -right-8 w-40 h-40 bg-primary-fixed/40 rounded-full blur-2xl pointer-events-none"></div>
-          </div>
-
-          <!-- Text column -->
-          <div class="reveal" style="transition-delay:0.15s">
-            <h2 class="text-4xl font-extrabold tracking-tight mb-2 text-on-surface">Krisna Cipta Raksa</h2>
-            <p class="text-primary font-semibold text-lg mb-8">Senior Full-Stack Developer, Building Since 2017</p>
-            <div class="space-y-5 text-lg text-on-surface-variant leading-relaxed">
-              <p>
-                I'm a software developer with over a decade of experience building digital products for large corporations and innovative startups across Indonesia. My clients include <strong class="text-on-surface font-semibold">PT Serasi Autoraya (Astra Group)</strong> and <strong class="text-on-surface font-semibold">PT Gunanusa Utama</strong>, organizations that demand enterprise-grade reliability and security.
-              </p>
-              <p>
-                I work across the full stack: backend APIs with <strong class="text-on-surface font-semibold">Laravel &amp; NestJS</strong>, modern frontends with <strong class="text-on-surface font-semibold">Next.js, React &amp; Vue</strong>, mobile apps with <strong class="text-on-surface font-semibold">Flutter</strong>, and production infrastructure. I don't just write code, I design architectures that let your product grow without hitting technical ceilings.
-              </p>
-              <p>
-                Every dollar you put into software should return real value. That's why I work like a technical partner, not just a vendor: I think about your business goals, push back when something doesn't make sense, and make sure everything delivered is solid in production.
-              </p>
-            </div>
-
-            <div class="mt-10 flex flex-wrap gap-3">
-              <span class="tech-chip px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-sm">Clean Architecture</span>
-              <span class="tech-chip px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-sm">REST &amp; GraphQL APIs</span>
-              <span class="tech-chip px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-sm">CI/CD &amp; DevOps</span>
-              <span class="tech-chip px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-sm">Cloud Infrastructure</span>
-              <span class="tech-chip px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-sm">DB Optimization</span>
-              <span class="tech-chip px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-sm">Mobile-First</span>
-              <span class="tech-chip px-4 py-1.5 rounded-full bg-surface-container-high text-on-surface text-sm">SOLID Principles</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ══════════════════════  CONTACT  ══════════════════════ -->
-    <section id="contact" class="py-24 px-6 lg:px-8">
-      <div class="max-w-7xl mx-auto">
-        <div class="bg-primary rounded-[3rem] p-10 lg:p-16 xl:p-20 text-on-primary overflow-hidden relative">
-
-          <!-- Decorative background orbs -->
-          <div class="absolute top-0 right-0 w-96 h-96 bg-white/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 pointer-events-none"></div>
-          <div class="absolute bottom-0 left-0 w-72 h-72 bg-white/5 rounded-full blur-2xl translate-y-1/3 -translate-x-1/4 pointer-events-none"></div>
-
-          <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 relative z-10">
-
-            <!-- Left: Info -->
-            <div class="reveal">
-              <h2 class="text-4xl lg:text-5xl font-extrabold tracking-tight mb-6 leading-tight">
-                Got a project in mind? Let's build it.
-              </h2>
-              <p class="text-primary-fixed text-lg mb-12 max-w-md leading-relaxed">
-                First consultation is free, no strings attached. Tell me what you're working on and I'll get back to you within 24 hours with a rough estimate and technical recommendations.
-              </p>
-              <div class="space-y-5">
-                <div class="flex items-center gap-4">
-                  <span class="material-symbols-outlined text-primary-fixed">mail</span>
-                  <a href="mailto:kciptaraksa@gmail.com" class="text-xl hover:text-primary-fixed transition-colors">kciptaraksa@gmail.com</a>
-                </div>
-                <!-- Social Links -->
-                <div class="flex items-center gap-6 pt-4">
-                  <a href="https://github.com/kcraksa" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-primary-fixed transition-colors">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" class="w-6 h-6 invert brightness-0" alt="GitHub" />
-                    <span class="text-lg font-medium">GitHub</span>
-                  </a>
-                </div>
-                <div class="flex items-center gap-6 pt-4">
-                  <a href="https://www.linkedin.com/in/krisna-cipta-raksa-7a8573121/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 hover:text-primary-fixed transition-colors">
-                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" class="w-6 h-6" alt="LinkedIn" />
-                    <span class="text-lg font-medium">LinkedIn</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Right: Form -->
-            <div class="bg-white rounded-3xl p-8 lg:p-10 text-on-surface shadow-2xl reveal" style="transition-delay:0.1s">
-              <h3 class="text-xl font-bold mb-6 text-on-surface">Send a Project Inquiry</h3>
-              <form id="contact-form" class="space-y-5" novalidate>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-                  <div class="space-y-1.5">
-                    <label class="text-sm font-bold text-on-surface-variant" for="name">Full Name</label>
-                    <input
-                      id="name" name="name" type="text"
-                      placeholder="John Doe"
-                      required
-                      class="w-full px-5 py-4 rounded-xl border border-outline focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all text-on-surface placeholder:text-outline"
-                    />
-                  </div>
-                  <div class="space-y-1.5">
-                    <label class="text-sm font-bold text-on-surface-variant" for="email">Email Address</label>
-                    <input
-                      id="email" name="email" type="email"
-                      placeholder="john@example.com"
-                      required
-                      class="w-full px-5 py-4 rounded-xl border border-outline focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all text-on-surface placeholder:text-outline"
-                    />
-                  </div>
-                </div>
-                <div class="space-y-1.5">
-                  <label class="text-sm font-bold text-on-surface-variant" for="subject">Subject</label>
-                  <input
-                    id="subject" name="subject" type="text"
-                    placeholder="New Web Application Project"
-                    class="w-full px-5 py-4 rounded-xl border border-outline focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all text-on-surface placeholder:text-outline"
-                  />
-                </div>
-                <div class="space-y-1.5">
-                  <label class="text-sm font-bold text-on-surface-variant" for="message">Project Brief</label>
-                  <textarea
-                    id="message" name="message"
-                    rows="4"
-                    placeholder="Tell me about your application requirements..."
-                    required
-                    class="w-full px-5 py-4 rounded-xl border border-outline focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-all resize-none text-on-surface placeholder:text-outline"
-                  ></textarea>
-                </div>
-                <button
-                  type="submit"
-                  class="w-full py-5 bg-primary text-on-primary rounded-xl font-extrabold text-lg hover:opacity-90 active:scale-95 transition-all duration-200 flex items-center justify-center gap-2"
-                >
-                  <span id="btn-text">Send Project Inquiry</span>
-                  <span class="material-symbols-outlined" style="font-size:20px;">send</span>
-                </button>
-                <p id="form-message" class="text-center text-sm font-medium hidden"></p>
-              </form>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ══════════════════════  FOOTER  ══════════════════════ -->
-  <footer class="bg-slate-50 border-t border-outline-variant/20 py-12">
-    <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
-      <div class="text-lg font-extrabold text-on-surface tracking-tight">
-        krisna<span class="text-primary">.dev</span>
-      </div>
-      <div class="text-sm text-on-surface-variant">
-        &copy; 2026 Krisna Cipta Raksa. All rights reserved.
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-set"><span>React.js</span><i></i><span>Next.js</span><i></i><span>Vue.js</span><i></i><span>JavaScript</span><i></i><span>Node.js</span><i></i><span>PHP</span><i></i><span>MySQL</span><i></i><span>REST APIs</span><i></i><span>Figma</span><i></i><span>Git</span><i></i></div>
       </div>
     </div>
-  </footer>
 
-  <!-- ══════════════════════  JAVASCRIPT  ══════════════════════ -->
-  <script>
-    // ── Mobile hamburger ──────────────────────────────────────────
-    const hamburger = document.getElementById('hamburger');
-    const mobileMenu = document.getElementById('mobile-menu');
-    const bars = hamburger.querySelectorAll('.hamburger-bar');
+    <!-- ═════════ STATEMENT ═════════ -->
+    <section class="statement" id="about" aria-labelledby="about-h">
+      <div class="wrap">
+        <h2 class="vh" id="about-h">About Krisna Cipta Raksa</h2>
+        <p data-words>Frontend-focused engineer, specialised in <strong>React.js</strong> and <strong>Next.js</strong> with real backend depth in PHP and Node.js. I run the whole delivery cycle: requirements, mockups, system modeling, code and documentation, with a strong focus on clean code and scalable architecture.</p>
+        <div class="statement-meta rv">
+          <span class="tag">Team lead &amp; code reviews</span>
+          <span class="tag">Frontend architecture</span>
+          <span class="tag">Release management</span>
+          <span class="tag">Business analyst consulting</span>
+          <span class="tag">Cross-functional collaboration</span>
+        </div>
+      </div>
+    </section>
 
-    hamburger.addEventListener('click', () => {
-      const isOpen = mobileMenu.classList.contains('open');
-      mobileMenu.classList.toggle('open');
-      // Animate bars to X
-      if (!isOpen) {
-        bars[0].style.transform = 'translateY(8px) rotate(45deg)';
-        bars[1].style.opacity = '0';
-        bars[2].style.transform = 'translateY(-8px) rotate(-45deg)';
-        bars[2].style.width = '24px';
-      } else {
-        bars[0].style.transform = '';
-        bars[1].style.opacity = '';
-        bars[2].style.transform = '';
-        bars[2].style.width = '';
-      }
-    });
+    <!-- ═════════ EXPERIENCE ═════════ -->
+    <section class="xp" id="experience" aria-labelledby="xp-h">
+      <div class="xp-pin">
+        <div class="wrap">
+          <div class="sh">
+            <h2 id="xp-h">Ten years, from first PHP app to <span class="dim">frontend architecture.</span></h2>
+          </div>
+        </div>
+        <div class="wrap xp-wrap-reset" style="padding-inline:0;max-width:none">
+          <div class="xp-track">
+            <article class="panel now">
+              <span class="yr" aria-hidden="true">2023</span>
+              <p class="when">Mar 2023 — Present</p>
+              <h3>Lead Frontend Engineer</h3>
+              <p class="org">PT Serasi Autoraya</p>
+              <div class="tools"><span>React.js</span><span>Next.js</span><span>Jira</span><span>Figma</span><span>GitHub Pages</span></div>
+              <ul>
+                <li>Build and maintain frontend applications with React.js and Next.js; improve UI/UX performance and responsiveness.</li>
+                <li>Lead the frontend team: break down tasks, detail them for team members, run code reviews.</li>
+                <li>Define frontend policies, coding rules and the frontend architecture; prepare and manage feature releases to production.</li>
+                <li>Member of the Architecture Review Board — reviewing system architecture weekly and identifying improvements.</li>
+                <li>Analyst consultant in backlog refinement with business analysts, detailing user stories recorded in Jira.</li>
+                <li>Write and maintain technical documentation on GitHub Pages, using AI tools to speed up writing.</li>
+              </ul>
+            </article>
+            <article class="panel">
+              <span class="yr" aria-hidden="true">2022</span>
+              <p class="when">May 2022 — Mar 2023</p>
+              <h3>Enterprise Application Developer</h3>
+              <p class="org">PT Serasi Autoraya</p>
+              <div class="tools"><span>Balsamiq</span><span>draw.io</span></div>
+              <ul>
+                <li>Built internal enterprise systems.</li>
+                <li>Gathered requirements from users and prepared solution plans.</li>
+                <li>Designed UI mockups in Balsamiq and flowcharts in draw.io.</li>
+                <li>Handled system integration and data processing.</li>
+              </ul>
+            </article>
+            <article class="panel">
+              <span class="yr" aria-hidden="true">2020</span>
+              <p class="when">Jun 2020 — May 2022</p>
+              <h3>Web Developer</h3>
+              <p class="org">Ciputra Group</p>
+              <div class="tools"><span>MS Visio</span><span>draw.io</span><span>ERD</span></div>
+              <ul>
+                <li>Developed web applications for internal and external users.</li>
+                <li>Held discussions with users and system analysts to gather requirements.</li>
+                <li>Created UI mockups and ERDs with MS Visio and draw.io.</li>
+                <li>Improved system performance and usability.</li>
+              </ul>
+            </article>
+            <article class="panel">
+              <span class="yr" aria-hidden="true">2017</span>
+              <p class="when">Mar 2017 — Jun 2020</p>
+              <h3>Programmer</h3>
+              <p class="org">Novell Pharmaceutical Laboratories</p>
+              <div class="tools"><span>DFD</span><span>MS Visio</span><span>Balsamiq</span></div>
+              <ul>
+                <li>Built internal information systems end to end, from requirement gathering to implementation.</li>
+                <li>Created DFDs and UI mockups with Microsoft Visio and Balsamiq, then implemented the code from those designs.</li>
+                <li>Improved workflow efficiency through automation.</li>
+              </ul>
+            </article>
+            <article class="panel">
+              <span class="yr" aria-hidden="true">2016</span>
+              <p class="when">Mar 2016 — Sep 2016</p>
+              <h3>Freelance Software Developer</h3>
+              <p class="org">Self-employed</p>
+              <div class="tools"><span>PHP</span><span>Java</span><span>MySQL</span></div>
+              <ul>
+                <li>Developed applications using PHP, Java and MySQL.</li>
+              </ul>
+            </article>
+          </div>
+          <div class="xp-bar" aria-hidden="true"><i></i></div>
+        </div>
+      </div>
+    </section>
 
-    // Close mobile menu when a link is clicked
-    document.querySelectorAll('.nav-link-mobile').forEach(link => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.remove('open');
-        bars[0].style.transform = '';
-        bars[1].style.opacity = '';
-        bars[2].style.transform = '';
-        bars[2].style.width = '';
-      });
-    });
+    <!-- ═════════ STACK ═════════ -->
+    <section class="stack" id="stack" aria-labelledby="stack-h">
+      <div class="wrap">
+        <div class="sh rv">
+          <h2 id="stack-h">A frontend-first toolkit, <span class="dim">with the backend to match.</span></h2>
+          <p>React and Next.js are where I spend my days. PHP, Node.js and SQL databases let me own a feature from the screen down to the data.</p>
+        </div>
+        <div class="bento">
+          <div class="cell big rv" data-tilt>
+            <h3>Frontend</h3>
+            <ul>
+              <li>React.js <small>primary</small></li>
+              <li>Next.js <small>primary</small></li>
+              <li>Vue.js</li>
+              <li>JavaScript</li>
+              <li>jQuery</li>
+            </ul>
+          </div>
+          <div class="cell rv" data-tilt>
+            <h3>Backend</h3>
+            <ul><li>PHP</li><li>Node.js</li></ul>
+          </div>
+          <div class="cell rv" data-tilt>
+            <h3>Database</h3>
+            <ul><li>MySQL</li><li>MS SQL Server</li></ul>
+          </div>
+          <div class="cell wide rv" data-tilt>
+            <h3>Tools</h3>
+            <ul><li>Git</li><li>GitHub Pages</li><li>REST APIs</li><li>Linux</li><li>Jira</li><li>Figma</li></ul>
+          </div>
+          <div class="cell rv" data-tilt>
+            <h3>Additional</h3>
+            <ul><li>Python <small>basic</small></li><li>Flutter <small>basic</small></li></ul>
+          </div>
+          <div class="cell wide rv" data-tilt style="grid-column: span 12">
+            <h3>Analysis &amp; design</h3>
+            <ul><li>Requirement gathering</li><li>User stories</li><li>Product backlog refinement</li><li>DFD</li><li>ERD</li><li>Flowchart</li><li>UI mockup (Balsamiq, Figma)</li><li>MS Visio</li><li>draw.io</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    // ── Active nav on scroll ──────────────────────────────────────
-    const sections = document.querySelectorAll('section[id]');
-    const navLinks = document.querySelectorAll('.nav-link');
+    <!-- ═════════ WORK ═════════ -->
+    <section class="work" id="work" aria-labelledby="work-h">
+      <div class="wrap">
+        <div class="sh rv">
+          <h2 id="work-h">Selected work.</h2>
+          <p>Products and platforms I’ve built and shipped, from corporate websites and e-commerce to internal enterprise systems.</p>
+        </div>
+        <div class="work-list">
+          <article class="wc" style="--i:0"><div class="wc-in">
+            <figure><img src="assets/opt/tractogo.webp" width="1400" height="706" loading="lazy" alt="TRACtoGo web app: car rental booking page with rental type and city selector" /></figure>
+            <div class="wc-body"><span class="idx">Web application</span><h3>TRACtoGo</h3>
+              <p>Transportation solution web app with multiple services such as Rent Car, Rent Bus and Airport Transfer.</p>
+              <div class="tags"><span>Web app</span><span>Booking flow</span></div>
+              <a class="btn btn-ghost go magnetic" href="https://tractogo.trac.astra.co.id/car-rental" target="_blank" rel="noopener noreferrer">Visit site <span class="arr" aria-hidden="true">↗</span></a></div>
+          </div></article>
+          <article class="wc" style="--i:1"><div class="wc-in">
+            <figure><img src="assets/opt/trac_compro.webp" width="1400" height="728" loading="lazy" alt="TRAC Rent Car company profile website homepage" /></figure>
+            <div class="wc-body"><span class="idx">Website</span><h3>TRAC Company Profile</h3>
+              <p>Corporate website for TRAC Rent Car, one of Indonesia’s largest vehicle rental companies.</p>
+              <div class="tags"><span>Corporate site</span></div>
+              <a class="btn btn-ghost go magnetic" href="https://trac.astra.co.id" target="_blank" rel="noopener noreferrer">Visit site <span class="arr" aria-hidden="true">↗</span></a></div>
+          </div></article>
+          <article class="wc" style="--i:2"><div class="wc-in">
+            <figure><img src="assets/opt/wms-gunanusa.webp" width="1400" height="685" loading="lazy" alt="Gunanusa warehouse management system dashboard" /></figure>
+            <div class="wc-body"><span class="idx">Internal system</span><h3>Gunanusa WMS</h3>
+              <p>Custom Warehouse Management System for PT Gunanusa Utama, covering real-time inventory, logistics and operational reporting.</p>
+              <div class="tags"><span>Enterprise</span><span>Inventory</span><span>Reporting</span></div>
+              <p class="private">Private system — no public link.</p></div>
+          </div></article>
+          <article class="wc" style="--i:3"><div class="wc-in">
+            <figure><img src="assets/opt/studiokado.webp" width="1400" height="679" loading="lazy" alt="Studiokado digital gifting platform homepage" /></figure>
+            <div class="wc-body"><span class="idx">Website</span><h3>Studiokado</h3>
+              <p>Digital gifting platform with multi-step checkout, product personalization and real-time delivery integration for a smooth shopping experience.</p>
+              <div class="tags"><span>E-commerce</span><span>Checkout</span></div>
+              <a class="btn btn-ghost go magnetic" href="https://studiokado.co.id" target="_blank" rel="noopener noreferrer">Visit site <span class="arr" aria-hidden="true">↗</span></a></div>
+          </div></article>
+          <article class="wc" style="--i:4"><div class="wc-in">
+            <figure><img src="assets/opt/zenenta.webp" width="1400" height="683" loading="lazy" alt="Zenenta Shop e-commerce storefront" /></figure>
+            <div class="wc-body"><span class="idx">Application</span><h3>Zenenta Shop</h3>
+              <p>Mobile-first e-commerce app with a dynamic product catalog and a streamlined checkout flow optimized for conversion.</p>
+              <div class="tags"><span>E-commerce</span><span>Mobile-first</span></div>
+              <a class="btn btn-ghost go magnetic" href="https://shop.zenenta.com" target="_blank" rel="noopener noreferrer">Visit site <span class="arr" aria-hidden="true">↗</span></a></div>
+          </div></article>
+          <article class="wc" style="--i:5"><div class="wc-in">
+            <figure><img src="assets/opt/indomaja.webp" width="1400" height="680" loading="lazy" alt="Indomaja handicraft showcase platform from Yogyakarta" /></figure>
+            <div class="wc-body"><span class="idx">Website</span><h3>Indomaja</h3>
+              <p>UMKM showcase platform for traditional handicraft products from Yogyakarta, such as old limestone, old terracotta and GRC. Built with Next.js for performance and SEO.</p>
+              <div class="tags"><span>Next.js</span><span>SEO</span></div>
+              <a class="btn btn-ghost go magnetic" href="https://indomaja.com" target="_blank" rel="noopener noreferrer">Visit site <span class="arr" aria-hidden="true">↗</span></a></div>
+          </div></article>
+          <article class="wc" style="--i:6"><div class="wc-in">
+            <figure><img src="assets/opt/piemultilingual.webp" width="1400" height="685" loading="lazy" alt="Pie Multilingual Service website homepage" /></figure>
+            <div class="wc-body"><span class="idx">Website</span><h3>Pie Multilingual Service</h3>
+              <p>Website for PIE Multilingual Service, a services company from the USA.</p>
+              <div class="tags"><span>Corporate site</span></div>
+              <a class="btn btn-ghost go magnetic" href="https://piemultilingual.com" target="_blank" rel="noopener noreferrer">Visit site <span class="arr" aria-hidden="true">↗</span></a></div>
+          </div></article>
+        </div>
 
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          const id = entry.target.id;
-          navLinks.forEach(link => {
-            link.classList.remove('active');
-            if (link.getAttribute('href') === `#${id}`) {
-              link.classList.add('active');
-            }
-          });
-        }
-      });
-    }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+        <div class="more rv">
+          <h3>Also built along the way.</h3>
+          <ul>
+            <li>Fixed Asset Management System <span>Enterprise</span></li>
+            <li>Print Management System <span>Enterprise</span></li>
+            <li>Decision Support System <span>C4.5 algorithm</span></li>
+            <li>Employee Promotion &amp; Mutation System <span>HR</span></li>
+            <li>POS Interface Application <span>Retail</span></li>
+            <li>…and more <span>Since 2016</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-    sections.forEach(sec => observer.observe(sec));
+    <!-- ═════════ PROCESS ═════════ -->
+    <section class="process" id="process" aria-labelledby="proc-h">
+      <div class="wrap">
+        <div class="proc">
+          <div class="proc-head">
+            <div class="sh rv">
+              <h2 id="proc-h">The full delivery cycle, <span class="dim">not just the UI.</span></h2>
+              <p>I’m comfortable at every step between a business request and a stable release, which makes handoffs smoother and surprises rarer.</p>
+            </div>
+          </div>
+          <div class="steps">
+            <span class="steps-fill" aria-hidden="true"></span>
+            <ol>
+            <li class="step"><h3>Requirement gathering</h3><p>Sitting with users and system analysts, writing user stories and refining the product backlog in Jira.</p><div class="tools"><span>User stories</span><span>Backlog refinement</span><span>Jira</span></div></li>
+            <li class="step"><h3>Solution planning &amp; mockups</h3><p>Turning requirements into a solution plan and clickable UI mockups before code is written.</p><div class="tools"><span>Figma</span><span>Balsamiq</span></div></li>
+            <li class="step"><h3>System modeling</h3><p>Data flow, entity relationships and process flows documented so the whole team shares one picture.</p><div class="tools"><span>DFD</span><span>ERD</span><span>Flowchart</span><span>MS Visio</span><span>draw.io</span></div></li>
+            <li class="step"><h3>Development</h3><p>Clean, reviewable code with a scalable architecture: React.js and Next.js on the front, PHP and Node.js behind it.</p><div class="tools"><span>React.js</span><span>Next.js</span><span>Node.js</span><span>PHP</span><span>REST APIs</span></div></li>
+            <li class="step"><h3>Release &amp; documentation</h3><p>Managing releases to production, reviewing architecture weekly, and keeping technical documentation current on GitHub Pages.</p><div class="tools"><span>Git</span><span>GitHub Pages</span><span>Architecture review</span></div></li>
+          </ol>
+          </div>
+        </div>
 
-    // ── Scroll-reveal animation ───────────────────────────────────
-    const revealObserver = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          revealObserver.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.08 });
+        <div class="lead">
+          <article class="rv"><h3>Leading the frontend team</h3><p>Task breakdown, detailed tickets and honest code reviews so every engineer can ship with confidence.</p></article>
+          <article class="rv"><h3>Defining the standards</h3><p>Frontend policies, coding rules and architecture decisions, written down and enforced consistently.</p></article>
+          <article class="rv"><h3>Bridging business and tech</h3><p>Consulting business analysts during backlog refinement so user stories are ready to build.</p></article>
+        </div>
+      </div>
+    </section>
 
-    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+    <!-- ═════════ EDUCATION ═════════ -->
+    <section class="edu" id="education" aria-labelledby="edu-h">
+      <div class="wrap edu-in">
+        <div class="rv"><span class="mono">Education</span><h3 id="edu-h">Bachelor of Information Systems</h3><p>Universitas Mercu Buana · 2013 – 2017</p></div>
+        <div class="rv"><span class="mono">Beyond the résumé</span><h3>How I work</h3><ul><li>Strong focus on clean code and scalable architecture</li><li>Experienced in cross-functional team collaboration</li></ul></div>
+      </div>
+    </section>
 
-    // ── Navbar shadow on scroll ───────────────────────────────────
-    const navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 10) {
-        navbar.style.boxShadow = '0 2px 20px rgba(0,74,198,0.08)';
-      } else {
-        navbar.style.boxShadow = 'none';
-      }
-    }, { passive: true });
+    <!-- ═════════ CONTACT ═════════ -->
+    <section class="contact" id="contact" aria-labelledby="contact-h">
+      <div class="wrap">
+        <span class="mono">Open to conversations</span>
+        <h2 id="contact-h">Have a product to ship? Let’s talk.</h2>
+        <p class="sub">Frontend engineering, architecture review or a full web build. Send a note and I’ll get back to you.</p>
+        <div class="cta-row">
+          <a class="btn btn-dark magnetic" href="mailto:kciptaraksa@gmail.com">Email me <span class="arr" aria-hidden="true">↗</span></a>
+          <a class="btn btn-line magnetic" href="https://wa.me/6282213845642" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="btn btn-line magnetic" href="https://www.linkedin.com/in/krisna-cipta-raksa-7a8573121/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a class="btn btn-line magnetic" href="https://github.com/kcraksa" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+        <dl class="contact-grid">
+          <div><dt>Email</dt><dd><a href="mailto:kciptaraksa@gmail.com">kciptaraksa@gmail.com</a></dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+6282213845642">0822 1384 5642</a></dd></div>
+          <div><dt>Location</dt><dd>Indonesia</dd></div>
+        </dl>
+        <div class="giant" aria-hidden="true">KRISNA CIPTA RAKSA</div>
+        <div class="foot"><span>© <span id="yr">2026</span> Krisna Cipta Raksa. Hand-built with HTML, CSS and GSAP.</span><a href="#home">Back to top ↑</a></div>
+      </div>
+    </section>
+  </main>
 
-    // ── Contact form ──────────────────────────────────────────────
-    const contactForm = document.getElementById('contact-form');
-    const formMessage = document.getElementById('form-message');
-    const btnText = document.getElementById('btn-text');
-
-    contactForm.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const name    = contactForm.name.value.trim();
-      const email   = contactForm.email.value.trim();
-      const subject = (contactForm.subject ? contactForm.subject.value.trim() : '');
-      const message = contactForm.message.value.trim();
-
-      if (!name || !email || !message) {
-        formMessage.textContent = 'Please fill in all required fields.';
-        formMessage.className = 'text-center text-sm font-medium text-error';
-        formMessage.classList.remove('hidden');
-        return;
-      }
-
-      btnText.textContent = 'Sending…';
-      try {
-        const res = await fetch('https://formspree.io/f/xvzvreyy', {
-          method: 'POST',
-          headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
-          body: JSON.stringify({ name, email, subject, message })
-        });
-          if (res.ok) {
-          contactForm.reset();
-          formMessage.textContent = '✓ Message sent! I will respond within 24 hours.';
-          formMessage.className = 'text-center text-sm font-medium text-green-600';
-        } else {
-          const data = await res.json();
-          formMessage.textContent = (data && data.errors ? data.errors.map(e => e.message).join(', ') : 'Failed to send message. Please try again.');
-          formMessage.className = 'text-center text-sm font-medium text-error';
-        }
-      } catch (_) {
-        formMessage.textContent = 'A connection error occurred. Please try again.';
-        formMessage.className = 'text-center text-sm font-medium text-error';
-      }
-      btnText.textContent = 'Send Project Inquiry';
-      formMessage.classList.remove('hidden');
-      setTimeout(() => formMessage.classList.add('hidden'), 6000);
-    });
-  </script>
-
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
