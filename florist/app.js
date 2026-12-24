@@ -18,3 +18,5 @@ form.addEventListener('submit', e => {
   const lines = [...new FormData(form)].filter(([, v]) => v.trim()).map(([k, v]) => `${k}: ${v}`);
   window.open(waUrl(`Halo, saya mau pesan bunga.\n${lines.join('\n')}`), '_blank', 'noopener');
 });
+
+document.querySelectorAll('[data-go]').forEach(a => a.addEventListener('click', () => document.querySelector(`[data-filter="${a.dataset.go}"]`).click()));
