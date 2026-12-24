@@ -27,8 +27,18 @@ nav a:hover{color:var(--color-accent)}
 .banner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr) minmax(0,1fr);align-items:end;background:var(--color-paper-2);text-align:center}
 .banner div{align-self:center;padding:var(--space-xl) var(--space-md)}
 .banner img{width:100%;max-height:30rem;object-fit:cover;mix-blend-mode:multiply}
-.banner h1{font-size:clamp(2rem,4.4vw,3.6rem);font-weight:400;margin:var(--space-sm) 0 var(--space-md)}
+.banner .title{font-size:clamp(2rem,4.4vw,3.6rem);font-weight:400;margin:var(--space-sm) 0 var(--space-md)}
 .banner .btn{margin-top:var(--space-lg)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track .banner{flex:0 0 100%;min-width:0;scroll-snap-align:start}
+.controls{display:flex;justify-content:center;align-items:center;gap:var(--space-xs);padding-top:var(--space-xs)}
+.controls button{min-width:2.75rem;height:2.75rem;border:0;background:none;color:var(--color-ink);font:1.4rem var(--font-body);cursor:pointer}
+.controls .play{font-size:.7rem}
+.dots{display:flex}
+.dots button{min-width:1.75rem}
+.dots button::before{content:"";display:block;width:.55rem;height:.55rem;margin:auto;border-radius:50%;background:var(--color-line)}
+.dots button[aria-current=true]::before{background:var(--color-ink)}
 .kicker{color:var(--color-accent);letter-spacing:.3em;text-transform:uppercase;font-size:var(--text-sm)}
 .perks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;border-bottom:var(--rule);text-align:center;font-size:var(--text-sm);color:var(--color-ink-2)}
 .perks li{padding:var(--space-lg) var(--space-xs)}
